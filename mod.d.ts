@@ -18,7 +18,7 @@
 
 // TypeScript Version: 4.1
 
-/// <reference types="@stdlib/types"/>
+/// <reference types="https://cdn.jsdelivr.net/gh/stdlib-js/types@main/index.d.ts"/>
 
 import { ComplexLike } from '@stdlib/types/complex';
 import { Int64, Uint64 } from '@stdlib/types/number';
