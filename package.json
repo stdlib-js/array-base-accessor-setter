@@ -64,7 +64,7 @@
     "@stdlib/number-uint64-base-assert-is-equal": "github:stdlib-js/number-uint64-base-assert-is-equal#main",
     "@stdlib/number-uint64-ctor": "github:stdlib-js/number-uint64-ctor#main",
     "@stdlib/random-base-discrete-uniform": "^0.2.2",
-    "@stdlib/string-format": "^0.2.3",
+    "@stdlib/error-tools-fmtprodmsg": "^0.2.3",
     "tape": "git+https://github.com/kgryte/tape.git#fix/globby",
     "istanbul": "^0.4.1",
     "tap-min": "git+https://github.com/Planeshifter/tap-min.git",
